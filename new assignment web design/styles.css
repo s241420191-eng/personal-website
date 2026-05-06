@@ -1,0 +1,96 @@
+/* Reset basic */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(to right, #dad8c9, #dad8c9);
+  color;
+
+}
+
+/* Navbar */
+nav {
+  background: #6e6f71;
+  
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #0B6623;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #a9a9a9, #a9a9a9);
+  color: rgb(0, 0, 0);
+}
+
+header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+header p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* Section */
+section {
+  padding: 40px;
+  margin: 30px auto;
+  max-width: 900px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Image */
+.profile-img {
+  width: 100%;
+  max-width: 400px;
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+p, h1, h2 {
+  margin: 10px 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #63696d;
+  color: white;
+  margin-top: 40px;
+}
+
+/* Hover effect section */
+section:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
